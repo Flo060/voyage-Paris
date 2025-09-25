@@ -1,0 +1,410 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Voyage Paris Brisoft AG//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:RDV%20%E2%80%A2%20Gare%20de%20Mulhouse-20250926T052500@paris-trip
+SUMMARY:Treffpunkt • Bahnhof Mülhausen
+DTSTART;TZID=Europe/Paris:20250926T052500
+DTEND;TZID=Europe/Paris:20250926T054600
+LOCATION:Gare de Mulhouse
+DESCRIPTION:Abfahrt TGV 6700 – Wagen 8\n🔗 Ort: https://www.google.com/maps/search/?api=1&query=Gare%20de%20Mulhouse\n🔗 Apple: https://maps.apple.com/?q=Gare%20de%20Mulhouse
+URL:https://www.google.com/maps/search/?api=1&query=Gare%20de%20Mulhouse
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Arriv%C3%A9e%20%E2%80%A2%20Paris%20Gare%20de%20Lyon-20250926T084300@paris-trip
+SUMMARY:Ankunft • Paris Gare de Lyon
+DTSTART;TZID=Europe/Paris:20250926T084300
+DTEND;TZID=Europe/Paris:20250926T090000
+LOCATION:Paris Gare de Lyon
+DESCRIPTION:Ankunft des TGV 6700\n🔗 Ort: https://www.google.com/maps/search/?api=1&query=Paris%20Gare%20de%20Lyon\n🔗 Apple: https://maps.apple.com/?q=Paris%20Gare%20de%20Lyon
+URL:https://www.google.com/maps/search/?api=1&query=Paris%20Gare%20de%20Lyon
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Transfert%20%E2%80%A2%20Gare%20de%20Lyon%20%E2%86%92%20H%C3%B4tels%20%28Porte%20de%20Montreuil%29-20250926T085000@paris-trip
+SUMMARY:Transfer • Gare de Lyon → Hotels (Porte de Montreuil)
+DTSTART;TZID=Europe/Paris:20250926T085000
+DTEND;TZID=Europe/Paris:20250926T092000
+LOCATION:Gare de Lyon → Porte de Montreuil
+DESCRIPTION:Empfohlene Route: RER A bis Nation → M9 bis Porte de Montreuil\n🔗 Google (ÖPNV): https://www.google.com/maps/dir/?api=1&origin=Gare%20de%20Lyon%2C%20Paris&destination=Porte%20de%20Montreuil%20%28m%C3%A9tro%29%2C%20Paris&travelmode=transit&dir_action=navigate\n🔗 Apple (ÖPNV): https://maps.apple.com/?saddr=Gare%20de%20Lyon%2C%20Paris&daddr=Porte%20de%20Montreuil%2C%20Paris&dirflg=r
+URL:https://www.google.com/maps/dir/?api=1&origin=Gare%20de%20Lyon%2C%20Paris&destination=Porte%20de%20Montreuil%20%28m%C3%A9tro%29%2C%20Paris&travelmode=transit&dir_action=navigate
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:H%C3%B4tel%20%E2%80%A2%20D%C3%A9pose%20bagages%20%2B%20petit-d%C3%A9jeuner-20250926T093000@paris-trip
+SUMMARY:Hotel • Gepäck abstellen + Frühstück
+DTSTART;TZID=Europe/Paris:20250926T093000
+DTEND;TZID=Europe/Paris:20250926T103000
+LOCATION:Quartier Porte de Montreuil (Ibis Styles / Ibis Nation Davout)
+DESCRIPTION:Adresse Ibis Styles: 36 Rue de la Croix Saint-Simon, 75020 Paris\nAdresse Ibis Nation Davout: 110 Rue des Orteaux, 75020 Paris\n🔗 Styles: https://maps.google.com/?q=36+Rue+de+la+Croix+Saint-Simon,+75020+Paris\n🔗 Davout: https://maps.google.com/?q=110+Rue+des+Orteaux,+75020+Paris
+ACTION:DISPLAY
+END:VEVENT
+BEGIN:VEVENT
+UID:Transfert%20%E2%80%A2%20H%C3%B4tels%20%E2%86%92%20Le%20Marais-20250926T110000@paris-trip
+SUMMARY:Transfer • Hotels → Le Marais
+DTSTART;TZID=Europe/Paris:20250926T110000
+DTEND;TZID=Europe/Paris:20250926T113000
+LOCATION:Porte de Montreuil → Rambuteau
+DESCRIPTION:Route: M9 Porte de Montreuil → République → M11 Rambuteau\n🔗 Google (ÖPNV): https://www.google.com/maps/dir/?api=1&origin=Porte%20de%20Montreuil%20%28m%C3%A9tro%29%2C%20Paris&destination=Rambuteau%20%28m%C3%A9tro%29%2C%20Paris&travelmode=transit&dir_action=navigate\n🔗 Apple (ÖPNV): https://maps.apple.com/?saddr=Porte%20de%20Montreuil%2C%20Paris&daddr=Rambuteau%2C%20Paris&dirflg=r
+URL:https://www.google.com/maps/dir/?api=1&origin=Porte%20de%20Montreuil%20%28m%C3%A9tro%29%2C%20Paris&destination=Rambuteau%20%28m%C3%A9tro%29%2C%20Paris&travelmode=transit&dir_action=navigate
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Balade%20%E2%80%A2%20D%C3%A9couverte%20du%20Marais-20250926T111500@paris-trip
+SUMMARY:Spaziergang • Entdeckung des Marais
+DTSTART;TZID=Europe/Paris:20250926T111500
+DTEND;TZID=Europe/Paris:20250926T131500
+LOCATION:Quartier du Marais (Rambuteau / Place des Vosges / Musée Picasso)
+DESCRIPTION:Freie Erkundung: Place des Vosges, Musée Picasso, Musée Carnavalet…\n🔗 Rambuteau: https://maps.google.com/?q=Rambuteau,+Paris\n🔗 Place des Vosges: https://maps.google.com/?q=Place+des+Vosges,+Paris
+URL:https://maps.google.com/?q=Place+des+Vosges,+Paris
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Transfert%20%E2%80%A2%20Marais%20%28Ch%C3%A2telet%29%20%E2%86%92%20Montmartre%20%28Abbesses%29-20250926T134500@paris-trip
+SUMMARY:Transfer • Marais (Châtelet) → Montmartre (Abbesses)
+DTSTART;TZID=Europe/Paris:20250926T134500
+DTEND;TZID=Europe/Paris:20250926T142500
+LOCATION:Châtelet → Abbesses
+DESCRIPTION:Route: M14 Madeleine → M12 Abbesses\n🔗 Google (ÖPNV): https://www.google.com/maps/dir/?api=1&origin=Ch%C3%A2telet%2C%20Paris&destination=Abbesses%20%28m%C3%A9tro%29%2C%20Paris&travelmode=transit&dir_action=navigate\n🔗 Apple (ÖPNV): https://maps.apple.com/?saddr=Ch%C3%A2telet%2C%20Paris&daddr=Abbesses%2C%20Paris&dirflg=r
+URL:https://www.google.com/maps/dir/?api=1&origin=Ch%C3%A2telet%2C%20Paris&destination=Abbesses%20%28m%C3%A9tro%29%2C%20Paris&travelmode=transit&dir_action=navigate
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Visite%20guid%C3%A9e%20%E2%80%A2%20Montmartre-20250926T143000@paris-trip
+SUMMARY:Geführte Tour • Montmartre
+DTSTART;TZID=Europe/Paris:20250926T143000
+DTEND;TZID=Europe/Paris:20250926T170000
+LOCATION:Place des Abbesses, 75018 Paris
+DESCRIPTION:Treffpunkt: hinter dem Metro-Ausgang (Linie 12)\nGuides: Dorothée (FR) +33 6 88 75 39 06 • Bénédicte (DE) +33 6 61 51 99 73\n⚠️ Bitte etwas früher eintreffen
+URL:https://maps.google.com/?q=Place+des+Abbesses,+75018+Paris
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Transfert%20%E2%80%A2%20Abbesses%20%E2%86%92%20Saint-Lazare-20250926T171500@paris-trip
+SUMMARY:Transfer • Abbesses → Saint-Lazare
+DTSTART;TZID=Europe/Paris:20250926T171500
+DTEND;TZID=Europe/Paris:20250926T173500
+LOCATION:Abbesses → Saint-Lazare
+DESCRIPTION:Route: M12 bis Saint-Lazare, dann 5–10 Min. zu Fuß bis Café du Mogador\n🔗 Google (ÖPNV): https://www.google.com/maps/dir/?api=1&origin=Abbesses%20%28m%C3%A9tro%29%2C%20Paris&destination=Saint-Lazare%2C%20Paris&travelmode=transit&dir_action=navigate\n🔗 Apple (ÖPNV): https://maps.apple.com/?saddr=Abbesses%2C%20Paris&daddr=Saint-Lazare%2C%20Paris&dirflg=r
+URL:https://www.google.com/maps/dir/?api=1&origin=Abbesses%20%28m%C3%A9tro%29%2C%20Paris&destination=Saint-Lazare%2C%20Paris&travelmode=transit&dir_action=navigate
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:D%C3%AEner%20%E2%80%A2%20Caf%C3%A9%20du%20Mogador-20250926T174500@paris-trip
+SUMMARY:Abendessen • Café du Mogador
+DTSTART;TZID=Europe/Paris:20250926T174500
+DTEND;TZID=Europe/Paris:20250926T191500
+LOCATION:57 Rue de la Chaussée d'Antin, 75009 Paris
+DESCRIPTION:Gemeinsames Abendessen vor der Show\n5 Min. zu Fuß bis Théâtre Mogador\n🔗 Ort: https://maps.app.goo.gl/3ruBJ5KXG17opmm7A
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Spectacle%20%E2%80%A2%20Le%20Roi%20Lion%20%28Th%C3%A9%C3%A2tre%20Mogador%29-20250926T193000@paris-trip
+SUMMARY:Show • Der König der Löwen (Théâtre Mogador)
+DTSTART;TZID=Europe/Paris:20250926T193000
+DTEND;TZID=Europe/Paris:20250926T224500
+LOCATION:25 Rue de Mogador, 75009 Paris
+DESCRIPTION:Musical – 5 Min. zu Fuß vom Restaurant\n🔗 Ort: https://www.google.com/maps/?q=25+Rue+de+Mogador,+75009+Paris
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Transfert%20%E2%80%A2%20H%C3%B4tels%20%E2%86%92%20Quartier%20Latin-20250927T093000@paris-trip
+SUMMARY:Transfer • Hotels → Quartier Latin
+DTSTART;TZID=Europe/Paris:20250927T093000
+DTEND;TZID=Europe/Paris:20250927T101500
+LOCATION:Porte de Montreuil → Saint-Michel
+DESCRIPTION:Route: M9 Porte de Montreuil → Strasbourg–Saint-Denis → M4 Saint-Michel\n🔗 Google (ÖPNV): https://www.google.com/maps/dir/?api=1&origin=Porte%20de%20Montreuil%20%28m%C3%A9tro%29%2C%20Paris&destination=Saint-Michel%20%28m%C3%A9tro%29%2C%20Paris&travelmode=transit&dir_action=navigate\n🔗 Apple (ÖPNV): https://maps.apple.com/?saddr=Porte%20de%20Montreuil%2C%20Paris&daddr=Saint-Michel%2C%20Paris&dirflg=r
+URL:https://www.google.com/maps/dir/?api=1&origin=Porte%20de%20Montreuil%20%28m%C3%A9tro%29%2C%20Paris&destination=Saint-Michel%20%28m%C3%A9tro%29%2C%20Paris&travelmode=transit&dir_action=navigate
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Balade%20%E2%80%A2%20Quartier%20Latin%20%28visite%20libre%29-20250927T101500@paris-trip
+SUMMARY:Spaziergang • Quartier Latin (frei)
+DTSTART;TZID=Europe/Paris:20250927T101500
+DTEND;TZID=Europe/Paris:20250927T114500
+LOCATION:Quartier Latin (Saint-Michel, Panthéon, Luxembourg)
+DESCRIPTION:Ideen: Panthéon, Jardin du Luxembourg, Musée de Cluny
+ACTION:DISPLAY
+END:VEVENT
+BEGIN:VEVENT
+UID:D%C3%A9jeuner%20%E2%80%A2%20Le%20Nouvel%20Institut-20250927T120000@paris-trip
+SUMMARY:Mittagessen • Le Nouvel Institut
+DTSTART;TZID=Europe/Paris:20250927T120000
+DTEND;TZID=Europe/Paris:20250927T133000
+LOCATION:1 Boulevard Saint-Germain, 75005 Paris
+DESCRIPTION:🔗 Ort: https://maps.google.com/?q=1+Boulevard+Saint-Germain,+75005+Paris,+France
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Transfert%20%E2%80%A2%20D%C3%A9jeuner%20%E2%86%92%20Rallye%20%28Port%20de%20Montebello%29-20250927T134000@paris-trip
+SUMMARY:Transfer • Mittagessen → Rallye (Port de Montebello)
+DTSTART;TZID=Europe/Paris:20250927T134000
+DTEND;TZID=Europe/Paris:20250927T141000
+LOCATION:Saint-Germain → Port de Montebello / Quai de la Tournelle
+DESCRIPTION:Zu Fuß (~10–20 Min.) entlang der Seine
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Rallye%20urbain%20%E2%80%A2%20Cit%C3%A9amup-20250927T143000@paris-trip
+SUMMARY:Stadtrallye • Citéamup
+DTSTART;TZID=Europe/Paris:20250927T143000
+DTEND;TZID=Europe/Paris:20250927T170000
+LOCATION:Port de Montebello (Quai de la Tournelle), 75005 Paris
+DESCRIPTION:Briefing + Spiel 2 Std. + Debrief 30 Min.\nLeitung: Pauline Fugaldi 06 77 92 79 91\n🔗 Treffpunkt: https://maps.app.goo.gl/1o7xZ4YUHW4gxDKP8
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Transfert%20%E2%80%A2%20Od%C3%A9on%20%E2%86%92%20La%20Motte-Picquet%20%E2%80%93%20Grenelle-20250927T171500@paris-trip
+SUMMARY:Transfer • Odéon → La Motte-Picquet – Grenelle
+DTSTART;TZID=Europe/Paris:20250927T171500
+DTEND;TZID=Europe/Paris:20250927T174000
+LOCATION:Odéon → La Motte-Picquet – Grenelle
+DESCRIPTION:Route: M10 Odéon → La Motte-Picquet – Grenelle\n🔗 Google (ÖPNV): https://www.google.com/maps/dir/?api=1&origin=Od%C3%A9on%20%28m%C3%A9tro%29%2C%20Paris&destination=La%20Motte-Picquet%20%E2%80%93%20Grenelle%2C%20Paris&travelmode=transit&dir_action=navigate\n🔗 Apple (ÖPNV): https://maps.apple.com/?saddr=Od%C3%A9on%2C%20Paris&daddr=La%20Motte-Picquet%20%E2%80%93%20Grenelle%2C%20Paris&dirflg=r
+URL:https://www.google.com/maps/dir/?api=1&origin=Od%C3%A9on%20%28m%C3%A9tro%29%2C%20Paris&destination=La%20Motte-Picquet%20%E2%80%93%20Grenelle%2C%20Paris&travelmode=transit&dir_action=navigate
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Photo%20de%20groupe%20%E2%80%A2%20Tour%20Eiffel-20250927T174500@paris-trip
+SUMMARY:Gruppenfoto • Eiffelturm
+DTSTART;TZID=Europe/Paris:20250927T174500
+DTEND;TZID=Europe/Paris:20250927T180000
+LOCATION:Champ de Mars, 75007 Paris
+DESCRIPTION:🔗 Ort: https://maps.google.com/?q=Champ+de+Mars,+75007+Paris
+ACTION:DISPLAY
+END:VEVENT
+BEGIN:VEVENT
+UID:Transfert%20%E2%80%A2%20Champ-de-Mars%20%E2%86%92%20Bowling%20Front%20de%20Seine-20250927T180500@paris-trip
+SUMMARY:Transfer • Champ-de-Mars → Bowling Front de Seine
+DTSTART;TZID=Europe/Paris:20250927T180500
+DTEND;TZID=Europe/Paris:20250927T182500
+LOCATION:Champ de Mars → 15 Rue Gaston de Caillavet, 75015 Paris
+DESCRIPTION:Zu Fuß / ggf. M6 je nach Andrang\n🔗 Ort: https://maps.google.com/?q=15+Rue+Gaston+de+Caillavet,+75015+Paris
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Bowling%20%E2%80%A2%20Front%20de%20Seine-20250927T183000@paris-trip
+SUMMARY:Bowling • Front de Seine
+DTSTART;TZID=Europe/Paris:20250927T183000
+DTEND;TZID=Europe/Paris:20250927T210000
+LOCATION:15 Rue Gaston de Caillavet, 75015 Paris
+DESCRIPTION:🔗 Ort: https://maps.google.com/?q=15+Rue+Gaston+de+Caillavet,+75015+Paris
+ACTION:DISPLAY
+END:VEVENT
+BEGIN:VEVENT
+UID:Transfert%20%E2%80%A2%20Bowling%20%E2%86%92%20Embarquement%20%28Diamant%20Bleu%29-20250927T204500@paris-trip
+SUMMARY:Transfer • Bowling → Einschiffung (Diamant Bleu)
+DTSTART;TZID=Europe/Paris:20250927T204500
+DTEND;TZID=Europe/Paris:20250927T211000
+LOCATION:Front de Seine → 2 Rue du Ranelagh, 75016 Paris
+DESCRIPTION:Zu Fuß (~25 Min.) / Alternativen per Metro\n🔗 Ort: https://maps.google.com/?q=2+Rue+du+Ranelagh,+75016+Paris
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:D%C3%AEner-croisi%C3%A8re%20%E2%80%A2%20Diamant%20Bleu-20250927T211500@paris-trip
+SUMMARY:Dinner-Kreuzfahrt • Diamant Bleu
+DTSTART;TZID=Europe/Paris:20250927T211500
+DTEND;TZID=Europe/Paris:20250928T003000
+LOCATION:2 Rue du Ranelagh, 75016 Paris
+DESCRIPTION:Einschiffung 21:15 • Abfahrt 21:45 • Rückkehr 00:00 • Ende 00:30\n🔗 Ort: https://maps.google.com/?q=2+Rue+du+Ranelagh,+75016+Paris
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Transfert%20%E2%80%A2%20Passy%20%E2%86%92%20Quai%20de%20la%20Gare%20%28Petit%20Bain%29-20250928T004000@paris-trip
+SUMMARY:Transfer • Passy → Quai de la Gare (Petit Bain)
+DTSTART;TZID=Europe/Paris:20250928T004000
+DTEND;TZID=Europe/Paris:20250928T010000
+LOCATION:Passy → Quai de la Gare
+DESCRIPTION:Route: M6 Passy → Quai de la Gare\n🔗 Google (ÖPNV): https://www.google.com/maps/dir/?api=1&origin=Passy%20%28m%C3%A9tro%29%2C%20Paris&destination=Quai%20de%20la%20Gare%20%28m%C3%A9tro%29%2C%20Paris&travelmode=transit&dir_action=navigate\n🔗 Apple (ÖPNV): https://maps.apple.com/?saddr=Passy%2C%20Paris&daddr=Quai%20de%20la%20Gare%2C%20Paris&dirflg=r
+URL:https://www.google.com/maps/dir/?api=1&origin=Passy%20%28m%C3%A9tro%29%2C%20Paris&destination=Quai%20de%20la%20Gare%20%28m%C3%A9tro%29%2C%20Paris&travelmode=transit&dir_action=navigate
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:After%20%E2%80%A2%20Petit%20Bain-20250928T010000@paris-trip
+SUMMARY:After • Petit Bain
+DTSTART;TZID=Europe/Paris:20250928T010000
+DTEND;TZID=Europe/Paris:20250928T060000
+LOCATION:Petit Bain, 7 Port de la Gare, 75013 Paris
+DESCRIPTION:🔗 Ort: https://maps.google.com/?q=Petit+Bain,+7+Port+de+la+Gare,+75013+Paris,+France
+ACTION:DISPLAY
+END:VEVENT
+BEGIN:VEVENT
+UID:Transfert%20%E2%80%A2%20H%C3%B4tels%20%E2%86%92%20Champs-%C3%89lys%C3%A9es-20250928T093000@paris-trip
+SUMMARY:Transfer • Hotels → Champs-Élysées
+DTSTART;TZID=Europe/Paris:20250928T093000
+DTEND;TZID=Europe/Paris:20250928T100000
+LOCATION:Porte de Vincennes → Concorde
+DESCRIPTION:Route: M1 Porte de Vincennes → Concorde\n🔗 Google (ÖPNV): https://www.google.com/maps/dir/?api=1&origin=Porte%20de%20Vincennes%20%28m%C3%A9tro%29%2C%20Paris&destination=Concorde%20%28m%C3%A9tro%29%2C%20Paris&travelmode=transit&dir_action=navigate\n🔗 Apple (ÖPNV): https://maps.apple.com/?saddr=Porte%20de%20Vincennes%2C%20Paris&daddr=Concorde%2C%20Paris&dirflg=r
+URL:https://www.google.com/maps/dir/?api=1&origin=Porte%20de%20Vincennes%20%28m%C3%A9tro%29%2C%20Paris&destination=Concorde%20%28m%C3%A9tro%29%2C%20Paris&travelmode=transit&dir_action=navigate
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Balade%20%E2%80%A2%20Champs-%C3%89lys%C3%A9es-20250928T100000@paris-trip
+SUMMARY:Spaziergang • Champs-Élysées
+DTSTART;TZID=Europe/Paris:20250928T100000
+DTEND;TZID=Europe/Paris:20250928T113000
+LOCATION:Avenue des Champs-Élysées, 75008 Paris
+DESCRIPTION:🔗 Ort: https://www.google.com/maps/search/?api=1&query=Champs-%C3%89lys%C3%A9es%2C%2075008%20Paris
+ACTION:DISPLAY
+END:VEVENT
+BEGIN:VEVENT
+UID:Brunch%20%E2%80%A2%20SOLIS-20250928T120000@paris-trip
+SUMMARY:Brunch • SOLIS
+DTSTART;TZID=Europe/Paris:20250928T120000
+DTEND;TZID=Europe/Paris:20250928T150000
+LOCATION:SOLIS Bar & Restaurant, 39 Av. de Wagram, 75017 Paris
+DESCRIPTION:🔗 Ort: https://maps.google.com/?q=39+Av.+de+Wagram,+75017+Paris,+France
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Transfert%20%E2%80%A2%20Charles%20de%20Gaulle-%C3%89toile%20%E2%86%92%20H%C3%B4tels-20250928T150500@paris-trip
+SUMMARY:Transfer • Charles de Gaulle–Étoile → Hotels
+DTSTART;TZID=Europe/Paris:20250928T150500
+DTEND;TZID=Europe/Paris:20250928T154500
+LOCATION:Charles de Gaulle–Étoile → Porte de Montreuil
+DESCRIPTION:Route: RER A → Nation → M9 Porte de Montreuil\n🔗 Google (ÖPNV): https://www.google.com/maps/dir/?api=1&origin=Charles%20de%20Gaulle%E2%80%93%C3%89toile%2C%20Paris&destination=Porte%20de%20Montreuil%20%28m%C3%A9tro%29%2C%20Paris&travelmode=transit&dir_action=navigate\n🔗 Apple (ÖPNV): https://maps.apple.com/?saddr=Charles%20de%20Gaulle%E2%80%93%C3%89toile%2C%20Paris&daddr=Porte%20de%20Montreuil%2C%20Paris&dirflg=r
+URL:https://www.google.com/maps/dir/?api=1&origin=Charles%20de%20Gaulle%E2%80%93%C3%89toile%2C%20Paris&destination=Porte%20de%20Montreuil%20%28m%C3%A9tro%29%2C%20Paris&travelmode=transit&dir_action=navigate
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Transfert%20%E2%80%A2%20H%C3%B4tels%20%E2%86%92%20Gare%20de%20Lyon-20250928T174500@paris-trip
+SUMMARY:Transfer • Hotels → Gare de Lyon
+DTSTART;TZID=Europe/Paris:20250928T174500
+DTEND;TZID=Europe/Paris:20250928T182000
+LOCATION:Porte de Montreuil → Gare de Lyon
+DESCRIPTION:Route: M9 Porte de Montreuil → Nation → M1 Nation → Gare de Lyon\n🔗 Google (ÖPNV): https://www.google.com/maps/dir/?api=1&origin=Porte%20de%20Montreuil%20%28m%C3%A9tro%29%2C%20Paris&destination=Gare%20de%20Lyon%2C%20Paris&travelmode=transit&dir_action=navigate\n🔗 Apple (ÖPNV): https://maps.apple.com/?saddr=Porte%20de%20Montreuil%2C%20Paris&daddr=Gare%20de%20Lyon%2C%20Paris&dirflg=r
+URL:https://www.google.com/maps/dir/?api=1&origin=Porte%20de%20Montreuil%20%28m%C3%A9tro%29%2C%20Paris&destination=Gare%20de%20Lyon%2C%20Paris&travelmode=transit&dir_action=navigate
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Retour%20%E2%80%A2%20TGV%206711%20Paris%20%E2%86%92%20Mulhouse-20250928T185100@paris-trip
+SUMMARY:Rückfahrt • TGV 6711 Paris → Mülhausen
+DTSTART;TZID=Europe/Paris:20250928T185100
+DTEND;TZID=Europe/Paris:20250928T215200
+LOCATION:Paris Gare de Lyon → Gare de Mulhouse
+DESCRIPTION:TGV 6711 – 2. Klasse, Wagen 18\n🔗 Paris Gare de Lyon: https://www.google.com/maps/search/?api=1&query=Paris%20Gare%20de%20Lyon
+ACTION:DISPLAY
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung 15 Minuten vorher
+END:VALARM
+END:VEVENT
+END:VCALENDAR
